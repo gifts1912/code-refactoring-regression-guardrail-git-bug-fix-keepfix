@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/keepfix",
   "title": "AI Refactor & Regression Guard · KeepFix",
   "description": "AI refactor & regression guard: stop coding agents from deleting old bug fixes during refactors.",
-  "version": "0.1.12",
+  "version": "0.1.13",
   "websiteUrl": "https://zhiyuanv.com/keepfix.html",
   "icons": [
     {
@@ -22,7 +22,7 @@
     {
       "registryType": "npm",
       "identifier": "keepfix-mcp",
-      "version": "0.1.12",
+      "version": "0.1.13",
       "transport": {
         "type": "stdio"
       },
