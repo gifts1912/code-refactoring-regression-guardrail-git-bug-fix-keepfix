@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "keepfix-mcp@0.1.15",
+        "keepfix-mcp@0.1.16",
         "mcp"
       ]
     }
