@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## 0.1.15 (2026-12-22)
+
+- Fixed: the link that switches the payment window between WeChat Pay and a bank card did nothing.
+- Easier to read: stronger contrast for the example strip and the payment status, and the price note always matches the amount charged.
+
 ## 0.1.14 (2026-12-22)
 
 - What is free changed: viewing, history scans, hints, checks, rebinds and verification are free without a limit on uses or projects, with up to 3 active guards per project. Adding a 4th guard to a project needs Pro. Guards that are already active always stay active and checked, however many there are.
