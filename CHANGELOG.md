@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.20 (2026-12-25)
+
+- DeepSeek Harness: the "+" page in the right sidebar now has a card for this plugin that says what it does; a click opens the plugin.
+- DeepSeek Harness: when a session moves into a Git worktree, the plugin follows it there.
+- Pro purchases made on the website can be synced into the plugin with one click, and members are counted correctly.
+
 ## 0.1.19 (2026-12-23)
 
 - In DeepSeek Harness the AI can now use KeepFix by itself: its tools are available in the conversation, with a skill that tells the AI when to call them. Before, KeepFix was only a panel there.
