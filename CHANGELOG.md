@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.24 (2026-12-28)
+
+- Fixed WeChat Pay QR codes getting cut off in short sidebars. A checkout view is counted only after the code loads and is visible.
+
 ## 0.1.23 (2026-12-28)
 
 - Keep unaffected regression checks available if one tool cannot register with DeepSeek Harness. Release tool handles on workspace close.
